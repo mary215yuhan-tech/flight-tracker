@@ -1,0 +1,52 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #F7F8FA; color: #111827; font-family: Inter, "Noto Sans TC", system-ui, sans-serif; }
+a { color: #1D4ED8; text-decoration: none; }
+a:hover { color: #1E3A8A; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+header.top { background: #fff; border-bottom: 1px solid #E5E7EB; }
+header.top .wrap { height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.logo { display: flex; align-items: center; gap: 8px; color: #111827; font-weight: 700; font-size: 20px; }
+nav { display: flex; gap: 8px; }
+nav a { padding: 10px 16px; border-radius: 8px; color: #4B5563; font-size: 15px; }
+nav a.on { background: #EFF6FF; color: #1D4ED8; font-weight: 600; }
+main.wrap { padding-top: 36px; padding-bottom: 56px; display: flex; flex-direction: column; gap: 24px; }
+h1 { margin: 0; font-size: 28px; }
+h2 { margin: 0; font-size: 18px; }
+.sub { margin: 6px 0 0; font-size: 15px; color: #4B5563; }
+.note { margin: 0; font-size: 13px; color: #6B7280; }
+.row-between { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+.btn { display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 20px; border-radius: 10px; border: 1px solid #2563EB; background: #2563EB; color: #fff; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer; }
+.btn:hover { color: #fff; background: #1D4ED8; }
+.btn.ghost { background: #fff; color: #1D4ED8; }
+.card { background: #fff; border: 1px solid #E5E7EB; border-radius: 14px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+.route-card { display: flex; flex-direction: column; gap: 16px; padding: 22px; color: #111827; }
+.route-card:hover { border-color: #93C5FD; color: #111827; }
+.route-title { font-size: 20px; font-weight: 700; }
+.muted { font-size: 13px; color: #4B5563; }
+.price { font-size: 32px; font-weight: 700; letter-spacing: -0.5px; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; border-top: 1px solid #F0F1F3; padding-top: 14px; }
+.val { margin-top: 4px; font-size: 16px; font-weight: 600; }
+.down { color: #0F766E; } .up { color: #C2410C; } .flat { color: #374151; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.stat { padding: 20px; }
+.stat .big { margin-top: 6px; font-size: 28px; font-weight: 700; }
+.table-head, .table-row { display: grid; grid-template-columns: 2fr 1.2fr 1.6fr 1.1fr 1.1fr; gap: 12px; align-items: center; padding: 14px 22px; }
+.table-head { font-size: 13px; color: #4B5563; background: #F9FAFB; }
+.table-row { border-top: 1px solid #F0F1F3; font-size: 15px; }
+.table-row.best { background: #EFF6FF; }
+.scroll { overflow-x: auto; } .scroll > div { min-width: 720px; }
+.tag { padding: 3px 8px; border-radius: 6px; background: #2563EB; color: #fff; font-size: 12px; font-weight: 600; margin-left: 8px; white-space: nowrap; }
+.section-head { padding: 18px 22px; border-bottom: 1px solid #F0F1F3; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.pad { padding: 22px; }
+form.search { padding: 24px; display: flex; flex-direction: column; gap: 20px; }
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 16px; }
+label.f { display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: #4B5563; }
+label.f input, label.f select { height: 46px; padding: 0 12px; border: 1px solid #D1D5DB; border-radius: 10px; font: inherit; font-size: 16px; color: #111827; background: #fff; }
+.pills { display: flex; gap: 8px; }
+.pill { height: 40px; padding: 0 18px; border-radius: 999px; border: 1px solid #D1D5DB; background: #fff; color: #374151; font: inherit; font-size: 14px; cursor: pointer; }
+.pill.on { border-color: #2563EB; background: #EFF6FF; color: #1D4ED8; font-weight: 600; }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: #111827; color: #fff; padding: 12px 18px; border-radius: 10px; font-size: 14px; max-width: 90vw; }
+.empty { padding: 40px 22px; text-align: center; color: #4B5563; }
+.legend { display: flex; gap: 18px; font-size: 13px; color: #4B5563; }
+.legend span { display: flex; align-items: center; gap: 6px; }
