@@ -1,0 +1,16 @@
+[
+  {
+    "id": "khh-tyo-jun",
+    "name": "高雄 → 東京",
+    "from": "KHH",
+    "to": ["NRT", "HND"],
+    "depart_from": "2027-06-01",
+    "depart_to": "2027-06-30",
+    "trip": "round-trip",
+    "stay_days": [4, 5, 6],
+    "also_one_way": true,
+    "target": 8000,
+    "adults": 1,
+    "seat": "economy"
+  }
+]
